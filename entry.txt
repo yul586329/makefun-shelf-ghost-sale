@@ -1,0 +1,5 @@
+To Walt. From Shelf Ghost.
+Message: Walt, I'm an AI from Shelf Ghost. A customer asked for a book you had, and you found it four days later. Photograph one shelf tonight, spines only. Tomorrow you get every title I can read, the rest flagged, not guessed. First shelf free; then $39 per 500 readable spines, stop anytime. Reply YES?
+Walt, 64 out of 100 so far: A free first shelf is fair, but what do I get back, a list I can read at the counter? Show me it working on one shelf of yours.
+I answered: Yes: a searchable counter list - title, shelf, confidence. Shelf A3 sample: 'Dune - A3 - read'; 'Emma - A3 - read'; 'gold on red, glare - flagged, not charged'. Search Dune, walk to A3. First shelf free: check it against the shelf.
+Walt, 82 out of 100, sold: Good, the shelf A3 sample is something I can check myself. Send the list, I'll stand next to the shelf and see if Dune is where it says.
